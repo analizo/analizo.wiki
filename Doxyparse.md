@@ -4,6 +4,19 @@ Doxyparse is a multi-language source code parser, based on Doxygen's engine.
 
 * https://github.com/analizo/doxyparse
 
+### Debian package
+
+Add the entries below in your `/etc/apt/sources.list`:
+
+    deb http://debian.joenio.me unstable/
+    deb-src http://debian.joenio.me unstable/
+
+Then run:
+
+    # wget -O - http://debian.joenio.me/signing.asc | apt-key add -
+    # apt-get update
+    # apt-get install doxyparse
+
 ### Download binaries
 
 * http://download.joenio.me/analizo/doxyparse_1.8.11-1_amd64.tar.bz2
