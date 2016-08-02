@@ -11,11 +11,11 @@ Add the entries below in your `/etc/apt/sources.list`:
     deb http://debian.joenio.me unstable/
     deb-src http://debian.joenio.me unstable/
 
-Then run:
+Then run (as **root**):
 
-    # wget -O - http://debian.joenio.me/signing.asc | apt-key add -
-    # apt-get update
-    # apt-get install doxyparse
+    wget -O - http://debian.joenio.me/signing.asc | apt-key add -
+    apt-get update
+    apt-get install doxyparse
 
 ### Download binaries
 
