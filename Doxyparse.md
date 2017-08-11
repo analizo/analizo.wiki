@@ -1,5 +1,7 @@
 Doxyparse is a multi-language source code parser, based on Doxygen's engine.
 
+> **ATTENTION:** [DEPRECATED]  follow [this link](/analizo/doxyparse/wiki) for a up-to-date install instructions.
+
 ### Source-code
 
 * https://github.com/analizo/doxyparse
